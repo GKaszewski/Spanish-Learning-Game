@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 31e2ff1e8af95445baca047097c44675, type: 3}
+  m_Name: Level1
+  m_EditorClassIdentifier: Game::LevelDefinition
+  Waves:
+  - EnemyDefinition: {fileID: 11400000, guid: 08819b263efd74ec49fa302907494a21, type: 2}
+    Count: 5
+    SpawnDelay: 2
+  - EnemyDefinition: {fileID: 11400000, guid: 08819b263efd74ec49fa302907494a21, type: 2}
+    Count: 5
+    SpawnDelay: 2
+  - EnemyDefinition: {fileID: 11400000, guid: 08819b263efd74ec49fa302907494a21, type: 2}
+    Count: 5
+    SpawnDelay: 2
+  WaveBreakDuration: 10
+  WinCondition:
+    Type: 0
+    Threshold: 0
+  LossCondition:
+    Type: 0
+    Threshold: 0

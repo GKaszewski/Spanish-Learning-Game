@@ -1,0 +1,4002 @@
+[
+  {
+    "source": "como",
+    "target": "as"
+  },
+  {
+    "source": "yo",
+    "target": "I"
+  },
+  {
+    "source": "su",
+    "target": "his"
+  },
+  {
+    "source": "que",
+    "target": "that"
+  },
+  {
+    "source": "él",
+    "target": "he"
+  },
+  {
+    "source": "era",
+    "target": "was"
+  },
+  {
+    "source": "para",
+    "target": "for"
+  },
+  {
+    "source": "en",
+    "target": "on"
+  },
+  {
+    "source": "son",
+    "target": "are"
+  },
+  {
+    "source": "con",
+    "target": "with"
+  },
+  {
+    "source": "ellos",
+    "target": "they"
+  },
+  {
+    "source": "ser",
+    "target": "be"
+  },
+  {
+    "source": "en",
+    "target": "at"
+  },
+  {
+    "source": "uno",
+    "target": "one"
+  },
+  {
+    "source": "tener",
+    "target": "have"
+  },
+  {
+    "source": "este",
+    "target": "this"
+  },
+  {
+    "source": "desde",
+    "target": "from"
+  },
+  {
+    "source": "por",
+    "target": "by"
+  },
+  {
+    "source": "caliente",
+    "target": "hot"
+  },
+  {
+    "source": "palabra",
+    "target": "word"
+  },
+  {
+    "source": "pero",
+    "target": "but"
+  },
+  {
+    "source": "qué",
+    "target": "what"
+  },
+  {
+    "source": "algunos",
+    "target": "some"
+  },
+  {
+    "source": "es",
+    "target": "is"
+  },
+  {
+    "source": "lo",
+    "target": "it"
+  },
+  {
+    "source": "usted",
+    "target": "you"
+  },
+  {
+    "source": "o",
+    "target": "or"
+  },
+  {
+    "source": "tenido",
+    "target": "had"
+  },
+  {
+    "source": "la",
+    "target": "the"
+  },
+  {
+    "source": "de",
+    "target": "of"
+  },
+  {
+    "source": "a",
+    "target": "to"
+  },
+  {
+    "source": "y",
+    "target": "and"
+  },
+  {
+    "source": "un",
+    "target": "a"
+  },
+  {
+    "source": "en",
+    "target": "in"
+  },
+  {
+    "source": "nos",
+    "target": "we"
+  },
+  {
+    "source": "lata",
+    "target": "can"
+  },
+  {
+    "source": "fuera",
+    "target": "out"
+  },
+  {
+    "source": "otros",
+    "target": "other"
+  },
+  {
+    "source": "eran",
+    "target": "were"
+  },
+  {
+    "source": "que",
+    "target": "which"
+  },
+  {
+    "source": "hacer",
+    "target": "do"
+  },
+  {
+    "source": "su",
+    "target": "their"
+  },
+  {
+    "source": "tiempo",
+    "target": "time"
+  },
+  {
+    "source": "si",
+    "target": "if"
+  },
+  {
+    "source": "lo hará",
+    "target": "will"
+  },
+  {
+    "source": "cómo",
+    "target": "how"
+  },
+  {
+    "source": "dicho",
+    "target": "said"
+  },
+  {
+    "source": "un",
+    "target": "an"
+  },
+  {
+    "source": "cada",
+    "target": "each"
+  },
+  {
+    "source": "decir",
+    "target": "tell"
+  },
+  {
+    "source": "hace",
+    "target": "does"
+  },
+  {
+    "source": "conjunto",
+    "target": "set"
+  },
+  {
+    "source": "tres",
+    "target": "three"
+  },
+  {
+    "source": "querer",
+    "target": "want"
+  },
+  {
+    "source": "aire",
+    "target": "air"
+  },
+  {
+    "source": "así",
+    "target": "well"
+  },
+  {
+    "source": "también",
+    "target": "also"
+  },
+  {
+    "source": "jugar",
+    "target": "play"
+  },
+  {
+    "source": "pequeño",
+    "target": "small"
+  },
+  {
+    "source": "fin",
+    "target": "end"
+  },
+  {
+    "source": "poner",
+    "target": "put"
+  },
+  {
+    "source": "casa",
+    "target": "home"
+  },
+  {
+    "source": "leer",
+    "target": "read"
+  },
+  {
+    "source": "mano",
+    "target": "hand"
+  },
+  {
+    "source": "puerto",
+    "target": "port"
+  },
+  {
+    "source": "grande",
+    "target": "large"
+  },
+  {
+    "source": "deletrear",
+    "target": "spell"
+  },
+  {
+    "source": "añadir",
+    "target": "add"
+  },
+  {
+    "source": "incluso",
+    "target": "even"
+  },
+  {
+    "source": "tierra",
+    "target": "land"
+  },
+  {
+    "source": "aquí",
+    "target": "here"
+  },
+  {
+    "source": "debe",
+    "target": "must"
+  },
+  {
+    "source": "grande",
+    "target": "big"
+  },
+  {
+    "source": "alto",
+    "target": "high"
+  },
+  {
+    "source": "tal",
+    "target": "such"
+  },
+  {
+    "source": "siga",
+    "target": "follow"
+  },
+  {
+    "source": "acto",
+    "target": "act"
+  },
+  {
+    "source": "por qué",
+    "target": "why"
+  },
+  {
+    "source": "preguntar",
+    "target": "ask"
+  },
+  {
+    "source": "hombres",
+    "target": "men"
+  },
+  {
+    "source": "cambio",
+    "target": "change"
+  },
+  {
+    "source": "se fue",
+    "target": "went"
+  },
+  {
+    "source": "luz",
+    "target": "light"
+  },
+  {
+    "source": "tipo",
+    "target": "kind"
+  },
+  {
+    "source": "fuera",
+    "target": "off"
+  },
+  {
+    "source": "necesitará",
+    "target": "need"
+  },
+  {
+    "source": "casa",
+    "target": "house"
+  },
+  {
+    "source": "imagen",
+    "target": "picture"
+  },
+  {
+    "source": "tratar",
+    "target": "try"
+  },
+  {
+    "source": "nosotros",
+    "target": "us"
+  },
+  {
+    "source": "de nuevo",
+    "target": "again"
+  },
+  {
+    "source": "animal",
+    "target": "animal"
+  },
+  {
+    "source": "punto",
+    "target": "point"
+  },
+  {
+    "source": "madre",
+    "target": "mother"
+  },
+  {
+    "source": "mundo",
+    "target": "world"
+  },
+  {
+    "source": "cerca",
+    "target": "near"
+  },
+  {
+    "source": "construir",
+    "target": "build"
+  },
+  {
+    "source": "auto",
+    "target": "self"
+  },
+  {
+    "source": "tierra",
+    "target": "earth"
+  },
+  {
+    "source": "padre",
+    "target": "father"
+  },
+  {
+    "source": "cualquier",
+    "target": "any"
+  },
+  {
+    "source": "nuevo",
+    "target": "new"
+  },
+  {
+    "source": "trabajo",
+    "target": "work"
+  },
+  {
+    "source": "parte",
+    "target": "part"
+  },
+  {
+    "source": "tomar",
+    "target": "take"
+  },
+  {
+    "source": "conseguir",
+    "target": "get"
+  },
+  {
+    "source": "lugar",
+    "target": "place"
+  },
+  {
+    "source": "hecho",
+    "target": "made"
+  },
+  {
+    "source": "vivir",
+    "target": "live"
+  },
+  {
+    "source": "donde",
+    "target": "where"
+  },
+  {
+    "source": "después",
+    "target": "after"
+  },
+  {
+    "source": "espalda",
+    "target": "back"
+  },
+  {
+    "source": "poco",
+    "target": "little"
+  },
+  {
+    "source": "sólo",
+    "target": "only"
+  },
+  {
+    "source": "ronda",
+    "target": "round"
+  },
+  {
+    "source": "hombre",
+    "target": "man"
+  },
+  {
+    "source": "años",
+    "target": "year"
+  },
+  {
+    "source": "vino",
+    "target": "came"
+  },
+  {
+    "source": "show",
+    "target": "show"
+  },
+  {
+    "source": "cada",
+    "target": "every"
+  },
+  {
+    "source": "buena",
+    "target": "good"
+  },
+  {
+    "source": "me",
+    "target": "me"
+  },
+  {
+    "source": "dar",
+    "target": "give"
+  },
+  {
+    "source": "nuestro",
+    "target": "our"
+  },
+  {
+    "source": "bajo",
+    "target": "under"
+  },
+  {
+    "source": "nombre",
+    "target": "name"
+  },
+  {
+    "source": "muy",
+    "target": "very"
+  },
+  {
+    "source": "a través de",
+    "target": "through"
+  },
+  {
+    "source": "sólo",
+    "target": "just"
+  },
+  {
+    "source": "forma",
+    "target": "form"
+  },
+  {
+    "source": "frase",
+    "target": "sentence"
+  },
+  {
+    "source": "gran",
+    "target": "great"
+  },
+  {
+    "source": "pensar",
+    "target": "think"
+  },
+  {
+    "source": "decir",
+    "target": "say"
+  },
+  {
+    "source": "ayudar",
+    "target": "help"
+  },
+  {
+    "source": "bajo",
+    "target": "low"
+  },
+  {
+    "source": "línea",
+    "target": "line"
+  },
+  {
+    "source": "ser distinto",
+    "target": "differ"
+  },
+  {
+    "source": "\"a su vez,\"",
+    "target": "turn"
+  },
+  {
+    "source": "causa",
+    "target": "cause"
+  },
+  {
+    "source": "mucho",
+    "target": "much"
+  },
+  {
+    "source": "significará",
+    "target": "mean"
+  },
+  {
+    "source": "antes",
+    "target": "before"
+  },
+  {
+    "source": "movimiento",
+    "target": "move"
+  },
+  {
+    "source": "derecho",
+    "target": "right"
+  },
+  {
+    "source": "niño",
+    "target": "boy"
+  },
+  {
+    "source": "viejo",
+    "target": "old"
+  },
+  {
+    "source": "demasiado",
+    "target": "too"
+  },
+  {
+    "source": "misma",
+    "target": "same"
+  },
+  {
+    "source": "ella",
+    "target": "she"
+  },
+  {
+    "source": "todo",
+    "target": "all"
+  },
+  {
+    "source": "hay",
+    "target": "there"
+  },
+  {
+    "source": "cuando",
+    "target": "when"
+  },
+  {
+    "source": "hasta",
+    "target": "up"
+  },
+  {
+    "source": "uso",
+    "target": "use"
+  },
+  {
+    "source": "su",
+    "target": "your"
+  },
+  {
+    "source": "camino",
+    "target": "way"
+  },
+  {
+    "source": "acerca",
+    "target": "about"
+  },
+  {
+    "source": "muchos",
+    "target": "many"
+  },
+  {
+    "source": "entonces",
+    "target": "then"
+  },
+  {
+    "source": "ellos",
+    "target": "them"
+  },
+  {
+    "source": "escribir",
+    "target": "write"
+  },
+  {
+    "source": "haría",
+    "target": "would"
+  },
+  {
+    "source": "como",
+    "target": "like"
+  },
+  {
+    "source": "así",
+    "target": "so"
+  },
+  {
+    "source": "éstos",
+    "target": "these"
+  },
+  {
+    "source": "su",
+    "target": "her"
+  },
+  {
+    "source": "largo",
+    "target": "long"
+  },
+  {
+    "source": "hacer",
+    "target": "make"
+  },
+  {
+    "source": "cosa",
+    "target": "thing"
+  },
+  {
+    "source": "ver",
+    "target": "see"
+  },
+  {
+    "source": "él",
+    "target": "him"
+  },
+  {
+    "source": "dos",
+    "target": "two"
+  },
+  {
+    "source": "tiene",
+    "target": "has"
+  },
+  {
+    "source": "buscar",
+    "target": "look"
+  },
+  {
+    "source": "más",
+    "target": "more"
+  },
+  {
+    "source": "día",
+    "target": "day"
+  },
+  {
+    "source": "podía",
+    "target": "could"
+  },
+  {
+    "source": "ir",
+    "target": "go"
+  },
+  {
+    "source": "venir",
+    "target": "come"
+  },
+  {
+    "source": "hizo",
+    "target": "did"
+  },
+  {
+    "source": "número",
+    "target": "number"
+  },
+  {
+    "source": "sonar",
+    "target": "sound"
+  },
+  {
+    "source": "no",
+    "target": "no"
+  },
+  {
+    "source": "más",
+    "target": "most"
+  },
+  {
+    "source": "personas",
+    "target": "people"
+  },
+  {
+    "source": "mi",
+    "target": "my"
+  },
+  {
+    "source": "sobre",
+    "target": "over"
+  },
+  {
+    "source": "saber",
+    "target": "know"
+  },
+  {
+    "source": "agua",
+    "target": "water"
+  },
+  {
+    "source": "que",
+    "target": "than"
+  },
+  {
+    "source": "llamada",
+    "target": "call"
+  },
+  {
+    "source": "primero",
+    "target": "first"
+  },
+  {
+    "source": "que",
+    "target": "who"
+  },
+  {
+    "source": "puede",
+    "target": "may"
+  },
+  {
+    "source": "abajo",
+    "target": "down"
+  },
+  {
+    "source": "lado",
+    "target": "side"
+  },
+  {
+    "source": "estado",
+    "target": "been"
+  },
+  {
+    "source": "ahora",
+    "target": "now"
+  },
+  {
+    "source": "encontrar",
+    "target": "find"
+  },
+  {
+    "source": "cabeza",
+    "target": "head"
+  },
+  {
+    "source": "de pie",
+    "target": "stand"
+  },
+  {
+    "source": "propio",
+    "target": "own"
+  },
+  {
+    "source": "página",
+    "target": "page"
+  },
+  {
+    "source": "debería",
+    "target": "should"
+  },
+  {
+    "source": "país",
+    "target": "country"
+  },
+  {
+    "source": "encontrado",
+    "target": "found"
+  },
+  {
+    "source": "respuesta",
+    "target": "answer"
+  },
+  {
+    "source": "escuela",
+    "target": "school"
+  },
+  {
+    "source": "crecer",
+    "target": "grow"
+  },
+  {
+    "source": "estudio",
+    "target": "study"
+  },
+  {
+    "source": "todavía",
+    "target": "still"
+  },
+  {
+    "source": "aprender",
+    "target": "learn"
+  },
+  {
+    "source": "planta",
+    "target": "plant"
+  },
+  {
+    "source": "cubierta",
+    "target": "cover"
+  },
+  {
+    "source": "alimentos",
+    "target": "food"
+  },
+  {
+    "source": "sol",
+    "target": "sun"
+  },
+  {
+    "source": "cuatro",
+    "target": "four"
+  },
+  {
+    "source": "entre",
+    "target": "between"
+  },
+  {
+    "source": "estado",
+    "target": "state"
+  },
+  {
+    "source": "mantener",
+    "target": "keep"
+  },
+  {
+    "source": "ojo",
+    "target": "eye"
+  },
+  {
+    "source": "nunca",
+    "target": "never"
+  },
+  {
+    "source": "último",
+    "target": "last"
+  },
+  {
+    "source": "dejar",
+    "target": "let"
+  },
+  {
+    "source": "pensado",
+    "target": "thought"
+  },
+  {
+    "source": "ciudad",
+    "target": "city"
+  },
+  {
+    "source": "árbol",
+    "target": "tree"
+  },
+  {
+    "source": "cruzar",
+    "target": "cross"
+  },
+  {
+    "source": "granja",
+    "target": "farm"
+  },
+  {
+    "source": "duro",
+    "target": "hard"
+  },
+  {
+    "source": "inicio",
+    "target": "start"
+  },
+  {
+    "source": "podría",
+    "target": "might"
+  },
+  {
+    "source": "historia",
+    "target": "story"
+  },
+  {
+    "source": "sierra",
+    "target": "saw"
+  },
+  {
+    "source": "ahora",
+    "target": "far"
+  },
+  {
+    "source": "mar",
+    "target": "sea"
+  },
+  {
+    "source": "dibujar",
+    "target": "draw"
+  },
+  {
+    "source": "izquierda",
+    "target": "left"
+  },
+  {
+    "source": "tarde",
+    "target": "late"
+  },
+  {
+    "source": "ejecutar",
+    "target": "run"
+  },
+  {
+    "source": "no",
+    "target": "don’t"
+  },
+  {
+    "source": "mientras",
+    "target": "while"
+  },
+  {
+    "source": "prensa",
+    "target": "press"
+  },
+  {
+    "source": "Cerrar",
+    "target": "close"
+  },
+  {
+    "source": "noche",
+    "target": "night"
+  },
+  {
+    "source": "reales",
+    "target": "real"
+  },
+  {
+    "source": "vida",
+    "target": "life"
+  },
+  {
+    "source": "pocos",
+    "target": "few"
+  },
+  {
+    "source": "norte",
+    "target": "north"
+  },
+  {
+    "source": "libro",
+    "target": "book"
+  },
+  {
+    "source": "llevar",
+    "target": "carry"
+  },
+  {
+    "source": "tomó",
+    "target": "took"
+  },
+  {
+    "source": "ciencia",
+    "target": "science"
+  },
+  {
+    "source": "comer",
+    "target": "eat"
+  },
+  {
+    "source": "habitación",
+    "target": "room"
+  },
+  {
+    "source": "amigo",
+    "target": "friend"
+  },
+  {
+    "source": "comenzó",
+    "target": "began"
+  },
+  {
+    "source": "gusta",
+    "target": "idea"
+  },
+  {
+    "source": "peces",
+    "target": "fish"
+  },
+  {
+    "source": "montaña",
+    "target": "mountain"
+  },
+  {
+    "source": "Deténgase",
+    "target": "stop"
+  },
+  {
+    "source": "una vez",
+    "target": "once"
+  },
+  {
+    "source": "base de",
+    "target": "base"
+  },
+  {
+    "source": "escuchar",
+    "target": "hear"
+  },
+  {
+    "source": "caballo",
+    "target": "horse"
+  },
+  {
+    "source": "cortada",
+    "target": "cut"
+  },
+  {
+    "source": "seguro",
+    "target": "sure"
+  },
+  {
+    "source": "ver",
+    "target": "watch"
+  },
+  {
+    "source": "colores",
+    "target": "color"
+  },
+  {
+    "source": "cara",
+    "target": "face"
+  },
+  {
+    "source": "madera",
+    "target": "wood"
+  },
+  {
+    "source": "principal",
+    "target": "main"
+  },
+  {
+    "source": "abierta",
+    "target": "open"
+  },
+  {
+    "source": "parecer",
+    "target": "seem"
+  },
+  {
+    "source": "juntos",
+    "target": "together"
+  },
+  {
+    "source": "próximo",
+    "target": "next"
+  },
+  {
+    "source": "blanco",
+    "target": "white"
+  },
+  {
+    "source": "niños",
+    "target": "children"
+  },
+  {
+    "source": "comenzar",
+    "target": "begin"
+  },
+  {
+    "source": "conseguido",
+    "target": "got"
+  },
+  {
+    "source": "caminar",
+    "target": "walk"
+  },
+  {
+    "source": "ejemplo",
+    "target": "example"
+  },
+  {
+    "source": "aliviar",
+    "target": "ease"
+  },
+  {
+    "source": "papel",
+    "target": "paper"
+  },
+  {
+    "source": "grupo",
+    "target": "group"
+  },
+  {
+    "source": "siempre",
+    "target": "always"
+  },
+  {
+    "source": "música",
+    "target": "music"
+  },
+  {
+    "source": "los",
+    "target": "those"
+  },
+  {
+    "source": "ambos",
+    "target": "both"
+  },
+  {
+    "source": "marca",
+    "target": "mark"
+  },
+  {
+    "source": "menudo",
+    "target": "often"
+  },
+  {
+    "source": "carta",
+    "target": "letter"
+  },
+  {
+    "source": "hasta",
+    "target": "until"
+  },
+  {
+    "source": "milla",
+    "target": "mile"
+  },
+  {
+    "source": "río",
+    "target": "river"
+  },
+  {
+    "source": "coche",
+    "target": "car"
+  },
+  {
+    "source": "pies",
+    "target": "feet"
+  },
+  {
+    "source": "cuidado",
+    "target": "care"
+  },
+  {
+    "source": "segundo",
+    "target": "second"
+  },
+  {
+    "source": "suficiente",
+    "target": "enough"
+  },
+  {
+    "source": "llano",
+    "target": "plain"
+  },
+  {
+    "source": "chica",
+    "target": "girl"
+  },
+  {
+    "source": "habitual",
+    "target": "usual"
+  },
+  {
+    "source": "joven",
+    "target": "young"
+  },
+  {
+    "source": "listo",
+    "target": "ready"
+  },
+  {
+    "source": "por encima de",
+    "target": "above"
+  },
+  {
+    "source": "nunca",
+    "target": "ever"
+  },
+  {
+    "source": "rojo",
+    "target": "red"
+  },
+  {
+    "source": "lista",
+    "target": "list"
+  },
+  {
+    "source": "aunque",
+    "target": "though"
+  },
+  {
+    "source": "sentir",
+    "target": "feel"
+  },
+  {
+    "source": "charla",
+    "target": "talk"
+  },
+  {
+    "source": "pájaro",
+    "target": "bird"
+  },
+  {
+    "source": "pronto",
+    "target": "soon"
+  },
+  {
+    "source": "cuerpo",
+    "target": "body"
+  },
+  {
+    "source": "perro",
+    "target": "dog"
+  },
+  {
+    "source": "familia",
+    "target": "family"
+  },
+  {
+    "source": "directa",
+    "target": "direct"
+  },
+  {
+    "source": "plantear",
+    "target": "pose"
+  },
+  {
+    "source": "dejar",
+    "target": "leave"
+  },
+  {
+    "source": "canción",
+    "target": "song"
+  },
+  {
+    "source": "medir",
+    "target": "measure"
+  },
+  {
+    "source": "puerta",
+    "target": "door"
+  },
+  {
+    "source": "producto",
+    "target": "product"
+  },
+  {
+    "source": "negro",
+    "target": "black"
+  },
+  {
+    "source": "corto",
+    "target": "short"
+  },
+  {
+    "source": "numeral",
+    "target": "numeral"
+  },
+  {
+    "source": "clase",
+    "target": "class"
+  },
+  {
+    "source": "viento",
+    "target": "wind"
+  },
+  {
+    "source": "pregunta",
+    "target": "question"
+  },
+  {
+    "source": "suceder",
+    "target": "happen"
+  },
+  {
+    "source": "completo",
+    "target": "complete"
+  },
+  {
+    "source": "buque",
+    "target": "ship"
+  },
+  {
+    "source": "zona",
+    "target": "area"
+  },
+  {
+    "source": "medio",
+    "target": "half"
+  },
+  {
+    "source": "roca",
+    "target": "rock"
+  },
+  {
+    "source": "orden",
+    "target": "order"
+  },
+  {
+    "source": "fuego",
+    "target": "fire"
+  },
+  {
+    "source": "sur",
+    "target": "south"
+  },
+  {
+    "source": "problema",
+    "target": "problem"
+  },
+  {
+    "source": "pieza",
+    "target": "piece"
+  },
+  {
+    "source": "dicho",
+    "target": "told"
+  },
+  {
+    "source": "sabía",
+    "target": "knew"
+  },
+  {
+    "source": "pasar",
+    "target": "pass"
+  },
+  {
+    "source": "desde",
+    "target": "since"
+  },
+  {
+    "source": "cima",
+    "target": "top"
+  },
+  {
+    "source": "todo",
+    "target": "whole"
+  },
+  {
+    "source": "rey",
+    "target": "king"
+  },
+  {
+    "source": "calle",
+    "target": "street"
+  },
+  {
+    "source": "pulgadas",
+    "target": "inch"
+  },
+  {
+    "source": "multiplicar",
+    "target": "multiply"
+  },
+  {
+    "source": "nada",
+    "target": "nothing"
+  },
+  {
+    "source": "curso",
+    "target": "course"
+  },
+  {
+    "source": "quedarse",
+    "target": "stay"
+  },
+  {
+    "source": "rueda",
+    "target": "wheel"
+  },
+  {
+    "source": "completo",
+    "target": "full"
+  },
+  {
+    "source": "fuerza",
+    "target": "force"
+  },
+  {
+    "source": "azul",
+    "target": "blue"
+  },
+  {
+    "source": "objeto",
+    "target": "object"
+  },
+  {
+    "source": "decidir",
+    "target": "decide"
+  },
+  {
+    "source": "superficie",
+    "target": "surface"
+  },
+  {
+    "source": "profunda",
+    "target": "deep"
+  },
+  {
+    "source": "luna",
+    "target": "moon"
+  },
+  {
+    "source": "isla",
+    "target": "island"
+  },
+  {
+    "source": "pie",
+    "target": "foot"
+  },
+  {
+    "source": "sistema",
+    "target": "system"
+  },
+  {
+    "source": "ocupado",
+    "target": "busy"
+  },
+  {
+    "source": "prueba",
+    "target": "test"
+  },
+  {
+    "source": "registro",
+    "target": "record"
+  },
+  {
+    "source": "barco",
+    "target": "boat"
+  },
+  {
+    "source": "común",
+    "target": "common"
+  },
+  {
+    "source": "oro",
+    "target": "gold"
+  },
+  {
+    "source": "posible",
+    "target": "possible"
+  },
+  {
+    "source": "plano",
+    "target": "plane"
+  },
+  {
+    "source": "lugar",
+    "target": "stead"
+  },
+  {
+    "source": "seco",
+    "target": "dry"
+  },
+  {
+    "source": "maravilla",
+    "target": "wonder"
+  },
+  {
+    "source": "risa",
+    "target": "laugh"
+  },
+  {
+    "source": "mil",
+    "target": "thousand"
+  },
+  {
+    "source": "hace",
+    "target": "ago"
+  },
+  {
+    "source": "corrió",
+    "target": "ran"
+  },
+  {
+    "source": "comprobar",
+    "target": "check"
+  },
+  {
+    "source": "juego",
+    "target": "game"
+  },
+  {
+    "source": "forma",
+    "target": "shape"
+  },
+  {
+    "source": "equiparar",
+    "target": "equate"
+  },
+  {
+    "source": "caliente",
+    "target": "hot"
+  },
+  {
+    "source": "señorita",
+    "target": "miss"
+  },
+  {
+    "source": "traído",
+    "target": "brought"
+  },
+  {
+    "source": "calor",
+    "target": "heat"
+  },
+  {
+    "source": "nieve",
+    "target": "snow"
+  },
+  {
+    "source": "neumáticos",
+    "target": "tire"
+  },
+  {
+    "source": "traer",
+    "target": "bring"
+  },
+  {
+    "source": "sí",
+    "target": "yes"
+  },
+  {
+    "source": "distante",
+    "target": "distant"
+  },
+  {
+    "source": "llenar",
+    "target": "fill"
+  },
+  {
+    "source": "al este",
+    "target": "east"
+  },
+  {
+    "source": "pintar",
+    "target": "paint"
+  },
+  {
+    "source": "idioma",
+    "target": "language"
+  },
+  {
+    "source": "entre",
+    "target": "among"
+  },
+  {
+    "source": "unidad",
+    "target": "unit"
+  },
+  {
+    "source": "potencia",
+    "target": "power"
+  },
+  {
+    "source": "ciudad",
+    "target": "town"
+  },
+  {
+    "source": "fina",
+    "target": "fine"
+  },
+  {
+    "source": "cierto",
+    "target": "certain"
+  },
+  {
+    "source": "volar",
+    "target": "fly"
+  },
+  {
+    "source": "caer",
+    "target": "fall"
+  },
+  {
+    "source": "conducir",
+    "target": "lead"
+  },
+  {
+    "source": "grito",
+    "target": "cry"
+  },
+  {
+    "source": "oscuro",
+    "target": "dark"
+  },
+  {
+    "source": "máquina",
+    "target": "machine"
+  },
+  {
+    "source": "nota",
+    "target": "note"
+  },
+  {
+    "source": "espere",
+    "target": "wait"
+  },
+  {
+    "source": "plan de",
+    "target": "plan"
+  },
+  {
+    "source": "figura",
+    "target": "figure"
+  },
+  {
+    "source": "estrella",
+    "target": "star"
+  },
+  {
+    "source": "caja",
+    "target": "box"
+  },
+  {
+    "source": "sustantivo",
+    "target": "noun"
+  },
+  {
+    "source": "campo",
+    "target": "field"
+  },
+  {
+    "source": "resto",
+    "target": "rest"
+  },
+  {
+    "source": "correcta",
+    "target": "correct"
+  },
+  {
+    "source": "capaz",
+    "target": "able"
+  },
+  {
+    "source": "libra",
+    "target": "pound"
+  },
+  {
+    "source": "hecho",
+    "target": "done"
+  },
+  {
+    "source": "belleza",
+    "target": "beauty"
+  },
+  {
+    "source": "unidad",
+    "target": "drive"
+  },
+  {
+    "source": "destacado",
+    "target": "stood"
+  },
+  {
+    "source": "contener",
+    "target": "contain"
+  },
+  {
+    "source": "delante",
+    "target": "front"
+  },
+  {
+    "source": "enseñar",
+    "target": "teach"
+  },
+  {
+    "source": "semana",
+    "target": "week"
+  },
+  {
+    "source": "último",
+    "target": "final"
+  },
+  {
+    "source": "dio",
+    "target": "gave"
+  },
+  {
+    "source": "verde",
+    "target": "green"
+  },
+  {
+    "source": "oh",
+    "target": "oh"
+  },
+  {
+    "source": "rápido",
+    "target": "quick"
+  },
+  {
+    "source": "desarrollar",
+    "target": "develop"
+  },
+  {
+    "source": "océano",
+    "target": "ocean"
+  },
+  {
+    "source": "caliente",
+    "target": "warm"
+  },
+  {
+    "source": "libre",
+    "target": "free"
+  },
+  {
+    "source": "minuto",
+    "target": "minute"
+  },
+  {
+    "source": "fuerte",
+    "target": "strong"
+  },
+  {
+    "source": "especial",
+    "target": "special"
+  },
+  {
+    "source": "mente",
+    "target": "mind"
+  },
+  {
+    "source": "detrás",
+    "target": "behind"
+  },
+  {
+    "source": "claro",
+    "target": "clear"
+  },
+  {
+    "source": "cola",
+    "target": "tail"
+  },
+  {
+    "source": "Produce",
+    "target": "produce"
+  },
+  {
+    "source": "hecho",
+    "target": "fact"
+  },
+  {
+    "source": "espacio",
+    "target": "space"
+  },
+  {
+    "source": "oído",
+    "target": "heard"
+  },
+  {
+    "source": "mejor",
+    "target": "best"
+  },
+  {
+    "source": "horas",
+    "target": "hour"
+  },
+  {
+    "source": "mejor",
+    "target": "better"
+  },
+  {
+    "source": "verdadero",
+    "target": "TRUE"
+  },
+  {
+    "source": "durante",
+    "target": "during"
+  },
+  {
+    "source": "cien",
+    "target": "hundred"
+  },
+  {
+    "source": "cinco",
+    "target": "five"
+  },
+  {
+    "source": "recordar",
+    "target": "remember"
+  },
+  {
+    "source": "paso",
+    "target": "step"
+  },
+  {
+    "source": "temprana",
+    "target": "early"
+  },
+  {
+    "source": "mantenga",
+    "target": "hold"
+  },
+  {
+    "source": "oeste",
+    "target": "west"
+  },
+  {
+    "source": "suelo",
+    "target": "ground"
+  },
+  {
+    "source": "interés",
+    "target": "interest"
+  },
+  {
+    "source": "llegar",
+    "target": "reach"
+  },
+  {
+    "source": "rápido",
+    "target": "fast"
+  },
+  {
+    "source": "verbo",
+    "target": "verb"
+  },
+  {
+    "source": "cantar",
+    "target": "sing"
+  },
+  {
+    "source": "escuchar",
+    "target": "listen"
+  },
+  {
+    "source": "seis",
+    "target": "six"
+  },
+  {
+    "source": "mesa",
+    "target": "table"
+  },
+  {
+    "source": "viajes",
+    "target": "travel"
+  },
+  {
+    "source": "menos",
+    "target": "less"
+  },
+  {
+    "source": "mañana",
+    "target": "morning"
+  },
+  {
+    "source": "diez",
+    "target": "ten"
+  },
+  {
+    "source": "sencilla",
+    "target": "simple"
+  },
+  {
+    "source": "varios",
+    "target": "several"
+  },
+  {
+    "source": "vocal",
+    "target": "vowel"
+  },
+  {
+    "source": "hacia",
+    "target": "toward"
+  },
+  {
+    "source": "guerra",
+    "target": "war"
+  },
+  {
+    "source": "sentar",
+    "target": "lay"
+  },
+  {
+    "source": "contra",
+    "target": "against"
+  },
+  {
+    "source": "patrón",
+    "target": "pattern"
+  },
+  {
+    "source": "lenta",
+    "target": "slow"
+  },
+  {
+    "source": "centro",
+    "target": "center"
+  },
+  {
+    "source": "amar",
+    "target": "love"
+  },
+  {
+    "source": "persona",
+    "target": "person"
+  },
+  {
+    "source": "dinero",
+    "target": "money"
+  },
+  {
+    "source": "servir",
+    "target": "serve"
+  },
+  {
+    "source": "aparecerá",
+    "target": "appear"
+  },
+  {
+    "source": "carretera",
+    "target": "road"
+  },
+  {
+    "source": "mapa",
+    "target": "map"
+  },
+  {
+    "source": "lluvia",
+    "target": "rain"
+  },
+  {
+    "source": "regla",
+    "target": "rule"
+  },
+  {
+    "source": "gobernar",
+    "target": "govern"
+  },
+  {
+    "source": "Halar",
+    "target": "pull"
+  },
+  {
+    "source": "frío",
+    "target": "cold"
+  },
+  {
+    "source": "aviso",
+    "target": "notice"
+  },
+  {
+    "source": "voz",
+    "target": "voice"
+  },
+  {
+    "source": "energía",
+    "target": "energy"
+  },
+  {
+    "source": "caza",
+    "target": "hunt"
+  },
+  {
+    "source": "probable",
+    "target": "probable"
+  },
+  {
+    "source": "cama",
+    "target": "bed"
+  },
+  {
+    "source": "hermano",
+    "target": "brother"
+  },
+  {
+    "source": "huevo",
+    "target": "egg"
+  },
+  {
+    "source": "paseo",
+    "target": "ride"
+  },
+  {
+    "source": "celular",
+    "target": "cell"
+  },
+  {
+    "source": "creer",
+    "target": "believe"
+  },
+  {
+    "source": "quizás",
+    "target": "perhaps"
+  },
+  {
+    "source": "recoger",
+    "target": "pick"
+  },
+  {
+    "source": "repentina",
+    "target": "sudden"
+  },
+  {
+    "source": "contar",
+    "target": "count"
+  },
+  {
+    "source": "plaza",
+    "target": "square"
+  },
+  {
+    "source": "razón",
+    "target": "reason"
+  },
+  {
+    "source": "longitud",
+    "target": "length"
+  },
+  {
+    "source": "representar",
+    "target": "represent"
+  },
+  {
+    "source": "arte",
+    "target": "art"
+  },
+  {
+    "source": "sujeto",
+    "target": "subject"
+  },
+  {
+    "source": "región",
+    "target": "region"
+  },
+  {
+    "source": "tamaño",
+    "target": "size"
+  },
+  {
+    "source": "variar",
+    "target": "vary"
+  },
+  {
+    "source": "resolver",
+    "target": "settle"
+  },
+  {
+    "source": "hablar",
+    "target": "speak"
+  },
+  {
+    "source": "peso",
+    "target": "weight"
+  },
+  {
+    "source": "general",
+    "target": "general"
+  },
+  {
+    "source": "hielo",
+    "target": "ice"
+  },
+  {
+    "source": "materia",
+    "target": "matter"
+  },
+  {
+    "source": "círculo",
+    "target": "circle"
+  },
+  {
+    "source": "par",
+    "target": "pair"
+  },
+  {
+    "source": "incluir",
+    "target": "include"
+  },
+  {
+    "source": "brecha",
+    "target": "divide"
+  },
+  {
+    "source": "sílaba",
+    "target": "syllable"
+  },
+  {
+    "source": "sentido",
+    "target": "felt"
+  },
+  {
+    "source": "gran",
+    "target": "grand"
+  },
+  {
+    "source": "bola",
+    "target": "ball"
+  },
+  {
+    "source": "aún",
+    "target": "yet"
+  },
+  {
+    "source": "ola",
+    "target": "wave"
+  },
+  {
+    "source": "caer",
+    "target": "drop"
+  },
+  {
+    "source": "corazón",
+    "target": "heart"
+  },
+  {
+    "source": "am",
+    "target": "am"
+  },
+  {
+    "source": "presente",
+    "target": "present"
+  },
+  {
+    "source": "pesada",
+    "target": "heavy"
+  },
+  {
+    "source": "danza",
+    "target": "dance"
+  },
+  {
+    "source": "motor",
+    "target": "engine"
+  },
+  {
+    "source": "posición",
+    "target": "position"
+  },
+  {
+    "source": "brazo",
+    "target": "arm"
+  },
+  {
+    "source": "amplio",
+    "target": "wide"
+  },
+  {
+    "source": "vela",
+    "target": "sail"
+  },
+  {
+    "source": "materiales",
+    "target": "material"
+  },
+  {
+    "source": "fracción",
+    "target": "fraction"
+  },
+  {
+    "source": "bosque",
+    "target": "forest"
+  },
+  {
+    "source": "sentarse",
+    "target": "sit"
+  },
+  {
+    "source": "carrera",
+    "target": "race"
+  },
+  {
+    "source": "ventana",
+    "target": "window"
+  },
+  {
+    "source": "tienda",
+    "target": "store"
+  },
+  {
+    "source": "verano",
+    "target": "summer"
+  },
+  {
+    "source": "tren",
+    "target": "train"
+  },
+  {
+    "source": "sueño",
+    "target": "sleep"
+  },
+  {
+    "source": "demostrar",
+    "target": "prove"
+  },
+  {
+    "source": "solitario",
+    "target": "lone"
+  },
+  {
+    "source": "pierna",
+    "target": "leg"
+  },
+  {
+    "source": "ejercicio",
+    "target": "exercise"
+  },
+  {
+    "source": "pared",
+    "target": "wall"
+  },
+  {
+    "source": "capturas",
+    "target": "catch"
+  },
+  {
+    "source": "monte",
+    "target": "mount"
+  },
+  {
+    "source": "desear",
+    "target": "wish"
+  },
+  {
+    "source": "cielo",
+    "target": "sky"
+  },
+  {
+    "source": "bordo",
+    "target": "board"
+  },
+  {
+    "source": "alegría",
+    "target": "joy"
+  },
+  {
+    "source": "invierno",
+    "target": "winter"
+  },
+  {
+    "source": "satélite",
+    "target": "sat"
+  },
+  {
+    "source": "escrito",
+    "target": "written"
+  },
+  {
+    "source": "salvaje",
+    "target": "wild"
+  },
+  {
+    "source": "instrumento",
+    "target": "instrument"
+  },
+  {
+    "source": "guardado",
+    "target": "kept"
+  },
+  {
+    "source": "vidrio",
+    "target": "glass"
+  },
+  {
+    "source": "hierba",
+    "target": "grass"
+  },
+  {
+    "source": "vaca",
+    "target": "cow"
+  },
+  {
+    "source": "trabajo",
+    "target": "job"
+  },
+  {
+    "source": "borde",
+    "target": "edge"
+  },
+  {
+    "source": "signo",
+    "target": "sign"
+  },
+  {
+    "source": "visita",
+    "target": "visit"
+  },
+  {
+    "source": "pasado",
+    "target": "past"
+  },
+  {
+    "source": "suave",
+    "target": "soft"
+  },
+  {
+    "source": "diversión",
+    "target": "fun"
+  },
+  {
+    "source": "brillante",
+    "target": "bright"
+  },
+  {
+    "source": "gas",
+    "target": "gas"
+  },
+  {
+    "source": "tiempo",
+    "target": "weather"
+  },
+  {
+    "source": "mes",
+    "target": "month"
+  },
+  {
+    "source": "millones",
+    "target": "million"
+  },
+  {
+    "source": "soportar",
+    "target": "bear"
+  },
+  {
+    "source": "acabado",
+    "target": "finish"
+  },
+  {
+    "source": "feliz",
+    "target": "happy"
+  },
+  {
+    "source": "esperanza",
+    "target": "hope"
+  },
+  {
+    "source": "flor",
+    "target": "flower"
+  },
+  {
+    "source": "vestir",
+    "target": "clothe"
+  },
+  {
+    "source": "extraño",
+    "target": "strange"
+  },
+  {
+    "source": "se ha ido",
+    "target": "gone"
+  },
+  {
+    "source": "comercio",
+    "target": "trade"
+  },
+  {
+    "source": "melodía",
+    "target": "melody"
+  },
+  {
+    "source": "viaje",
+    "target": "trip"
+  },
+  {
+    "source": "oficina",
+    "target": "office"
+  },
+  {
+    "source": "recibir",
+    "target": "receive"
+  },
+  {
+    "source": "fila",
+    "target": "row"
+  },
+  {
+    "source": "boca",
+    "target": "mouth"
+  },
+  {
+    "source": "exacta",
+    "target": "exact"
+  },
+  {
+    "source": "símbolo",
+    "target": "symbol"
+  },
+  {
+    "source": "morir",
+    "target": "die"
+  },
+  {
+    "source": "menos",
+    "target": "least"
+  },
+  {
+    "source": "problema",
+    "target": "trouble"
+  },
+  {
+    "source": "grito",
+    "target": "shout"
+  },
+  {
+    "source": "excepto",
+    "target": "except"
+  },
+  {
+    "source": "escribió",
+    "target": "wrote"
+  },
+  {
+    "source": "semilla",
+    "target": "seed"
+  },
+  {
+    "source": "tono",
+    "target": "tone"
+  },
+  {
+    "source": "unirse",
+    "target": "join"
+  },
+  {
+    "source": "sugerir",
+    "target": "suggest"
+  },
+  {
+    "source": "limpia",
+    "target": "clean"
+  },
+  {
+    "source": "rotura",
+    "target": "break"
+  },
+  {
+    "source": "dama",
+    "target": "lady"
+  },
+  {
+    "source": "patio",
+    "target": "yard"
+  },
+  {
+    "source": "aumentando",
+    "target": "rise"
+  },
+  {
+    "source": "mal",
+    "target": "bad"
+  },
+  {
+    "source": "golpe",
+    "target": "blow"
+  },
+  {
+    "source": "aceite",
+    "target": "oil"
+  },
+  {
+    "source": "sangre",
+    "target": "blood"
+  },
+  {
+    "source": "tocar",
+    "target": "touch"
+  },
+  {
+    "source": "creció",
+    "target": "grew"
+  },
+  {
+    "source": "ciento",
+    "target": "cent"
+  },
+  {
+    "source": "mezclar",
+    "target": "mix"
+  },
+  {
+    "source": "equipo",
+    "target": "team"
+  },
+  {
+    "source": "alambre",
+    "target": "wire"
+  },
+  {
+    "source": "costo",
+    "target": "cost"
+  },
+  {
+    "source": "perdido",
+    "target": "lost"
+  },
+  {
+    "source": "marrón",
+    "target": "brown"
+  },
+  {
+    "source": "desgaste",
+    "target": "wear"
+  },
+  {
+    "source": "jardín",
+    "target": "garden"
+  },
+  {
+    "source": "igual",
+    "target": "equal"
+  },
+  {
+    "source": "enviado",
+    "target": "sent"
+  },
+  {
+    "source": "elegir",
+    "target": "choose"
+  },
+  {
+    "source": "cayó",
+    "target": "fell"
+  },
+  {
+    "source": "encajar",
+    "target": "fit"
+  },
+  {
+    "source": "fluir",
+    "target": "flow"
+  },
+  {
+    "source": "justo",
+    "target": "fair"
+  },
+  {
+    "source": "banco",
+    "target": "bank"
+  },
+  {
+    "source": "recoger",
+    "target": "collect"
+  },
+  {
+    "source": "guardar",
+    "target": "save"
+  },
+  {
+    "source": "el control",
+    "target": "control"
+  },
+  {
+    "source": "decimal",
+    "target": "decimal"
+  },
+  {
+    "source": "oído",
+    "target": "ear"
+  },
+  {
+    "source": "demás",
+    "target": "else"
+  },
+  {
+    "source": "bastante",
+    "target": "quite"
+  },
+  {
+    "source": "rompió",
+    "target": "broke"
+  },
+  {
+    "source": "caso",
+    "target": "case"
+  },
+  {
+    "source": "medio",
+    "target": "middle"
+  },
+  {
+    "source": "matar",
+    "target": "kill"
+  },
+  {
+    "source": "hijo",
+    "target": "son"
+  },
+  {
+    "source": "lago",
+    "target": "lake"
+  },
+  {
+    "source": "momento",
+    "target": "moment"
+  },
+  {
+    "source": "escala",
+    "target": "scale"
+  },
+  {
+    "source": "fuerte",
+    "target": "loud"
+  },
+  {
+    "source": "primavera",
+    "target": "spring"
+  },
+  {
+    "source": "observar",
+    "target": "observe"
+  },
+  {
+    "source": "niño",
+    "target": "child"
+  },
+  {
+    "source": "recta",
+    "target": "straight"
+  },
+  {
+    "source": "consonante",
+    "target": "consonant"
+  },
+  {
+    "source": "nación",
+    "target": "nation"
+  },
+  {
+    "source": "diccionario",
+    "target": "dictionary"
+  },
+  {
+    "source": "leche",
+    "target": "milk"
+  },
+  {
+    "source": "velocidad",
+    "target": "speed"
+  },
+  {
+    "source": "método",
+    "target": "method"
+  },
+  {
+    "source": "órgano",
+    "target": "organ"
+  },
+  {
+    "source": "pagar",
+    "target": "pay"
+  },
+  {
+    "source": "edad",
+    "target": "age"
+  },
+  {
+    "source": "sección",
+    "target": "section"
+  },
+  {
+    "source": "vestido",
+    "target": "dress"
+  },
+  {
+    "source": "nube",
+    "target": "cloud"
+  },
+  {
+    "source": "sorpresa",
+    "target": "surprise"
+  },
+  {
+    "source": "tranquila",
+    "target": "quiet"
+  },
+  {
+    "source": "piedra",
+    "target": "stone"
+  },
+  {
+    "source": "pequeño",
+    "target": "tiny"
+  },
+  {
+    "source": "ascenso",
+    "target": "climb"
+  },
+  {
+    "source": "fresco",
+    "target": "cool"
+  },
+  {
+    "source": "diseño",
+    "target": "design"
+  },
+  {
+    "source": "pobre",
+    "target": "poor"
+  },
+  {
+    "source": "mucho",
+    "target": "lot"
+  },
+  {
+    "source": "experimento",
+    "target": "experiment"
+  },
+  {
+    "source": "inferior",
+    "target": "bottom"
+  },
+  {
+    "source": "clave",
+    "target": "key"
+  },
+  {
+    "source": "hierro",
+    "target": "iron"
+  },
+  {
+    "source": "sola",
+    "target": "single"
+  },
+  {
+    "source": "palillo",
+    "target": "stick"
+  },
+  {
+    "source": "plana",
+    "target": "flat"
+  },
+  {
+    "source": "veinte",
+    "target": "twenty"
+  },
+  {
+    "source": "piel",
+    "target": "skin"
+  },
+  {
+    "source": "sonrisa",
+    "target": "smile"
+  },
+  {
+    "source": "pliegue",
+    "target": "crease"
+  },
+  {
+    "source": "agujero",
+    "target": "hole"
+  },
+  {
+    "source": "saltar",
+    "target": "jump"
+  },
+  {
+    "source": "bebé",
+    "target": "baby"
+  },
+  {
+    "source": "ocho",
+    "target": "eight"
+  },
+  {
+    "source": "pueblo",
+    "target": "village"
+  },
+  {
+    "source": "se reúnen",
+    "target": "meet"
+  },
+  {
+    "source": "raíz",
+    "target": "root"
+  },
+  {
+    "source": "comprar",
+    "target": "buy"
+  },
+  {
+    "source": "aumentar",
+    "target": "raise"
+  },
+  {
+    "source": "resolver",
+    "target": "solve"
+  },
+  {
+    "source": "de metal",
+    "target": "metal"
+  },
+  {
+    "source": "si",
+    "target": "whether"
+  },
+  {
+    "source": "empujar",
+    "target": "push"
+  },
+  {
+    "source": "siete",
+    "target": "seven"
+  },
+  {
+    "source": "párrafo",
+    "target": "paragraph"
+  },
+  {
+    "source": "tercero",
+    "target": "third"
+  },
+  {
+    "source": "deberá",
+    "target": "shall"
+  },
+  {
+    "source": "en espera",
+    "target": "held"
+  },
+  {
+    "source": "pelo",
+    "target": "hair"
+  },
+  {
+    "source": "describir",
+    "target": "describe"
+  },
+  {
+    "source": "cocinero",
+    "target": "cook"
+  },
+  {
+    "source": "piso",
+    "target": "floor"
+  },
+  {
+    "source": "ya sea",
+    "target": "either"
+  },
+  {
+    "source": "resultado",
+    "target": "result"
+  },
+  {
+    "source": "quemar",
+    "target": "burn"
+  },
+  {
+    "source": "colina",
+    "target": "hill"
+  },
+  {
+    "source": "seguro",
+    "target": "safe"
+  },
+  {
+    "source": "gato",
+    "target": "cat"
+  },
+  {
+    "source": "siglo",
+    "target": "century"
+  },
+  {
+    "source": "considerar",
+    "target": "consider"
+  },
+  {
+    "source": "tipo",
+    "target": "type"
+  },
+  {
+    "source": "ley",
+    "target": "law"
+  },
+  {
+    "source": "bit",
+    "target": "bit"
+  },
+  {
+    "source": "costa",
+    "target": "coast"
+  },
+  {
+    "source": "copia",
+    "target": "copy"
+  },
+  {
+    "source": "frase",
+    "target": "phrase"
+  },
+  {
+    "source": "silencio",
+    "target": "silent"
+  },
+  {
+    "source": "de altura",
+    "target": "tall"
+  },
+  {
+    "source": "arena",
+    "target": "sand"
+  },
+  {
+    "source": "suelo",
+    "target": "soil"
+  },
+  {
+    "source": "rollo",
+    "target": "roll"
+  },
+  {
+    "source": "temperatura",
+    "target": "temperature"
+  },
+  {
+    "source": "dedo",
+    "target": "finger"
+  },
+  {
+    "source": "industria",
+    "target": "industry"
+  },
+  {
+    "source": "valor",
+    "target": "value"
+  },
+  {
+    "source": "lucha",
+    "target": "fight"
+  },
+  {
+    "source": "mentira",
+    "target": "lie"
+  },
+  {
+    "source": "batir",
+    "target": "beat"
+  },
+  {
+    "source": "excitar",
+    "target": "excite"
+  },
+  {
+    "source": "naturales",
+    "target": "natural"
+  },
+  {
+    "source": "vista",
+    "target": "view"
+  },
+  {
+    "source": "sentido",
+    "target": "sense"
+  },
+  {
+    "source": "de capital",
+    "target": "capital"
+  },
+  {
+    "source": "no lo hará",
+    "target": "won’t"
+  },
+  {
+    "source": "silla",
+    "target": "chair"
+  },
+  {
+    "source": "peligro",
+    "target": "danger"
+  },
+  {
+    "source": "fruta",
+    "target": "fruit"
+  },
+  {
+    "source": "rica",
+    "target": "rich"
+  },
+  {
+    "source": "de espesor",
+    "target": "thick"
+  },
+  {
+    "source": "soldado",
+    "target": "soldier"
+  },
+  {
+    "source": "proceso",
+    "target": "process"
+  },
+  {
+    "source": "operar",
+    "target": "operate"
+  },
+  {
+    "source": "práctica",
+    "target": "practice"
+  },
+  {
+    "source": "separada",
+    "target": "separate"
+  },
+  {
+    "source": "difícil",
+    "target": "difficult"
+  },
+  {
+    "source": "médico",
+    "target": "doctor"
+  },
+  {
+    "source": "por favor",
+    "target": "please"
+  },
+  {
+    "source": "proteger",
+    "target": "protect"
+  },
+  {
+    "source": "mediodía",
+    "target": "noon"
+  },
+  {
+    "source": "de cultivos",
+    "target": "crop"
+  },
+  {
+    "source": "moderno",
+    "target": "modern"
+  },
+  {
+    "source": "elemento",
+    "target": "element"
+  },
+  {
+    "source": "golpear",
+    "target": "hit"
+  },
+  {
+    "source": "estudiante",
+    "target": "student"
+  },
+  {
+    "source": "esquina",
+    "target": "corner"
+  },
+  {
+    "source": "partido",
+    "target": "party"
+  },
+  {
+    "source": "suministro",
+    "target": "supply"
+  },
+  {
+    "source": "cuya",
+    "target": "whose"
+  },
+  {
+    "source": "localizar",
+    "target": "locate"
+  },
+  {
+    "source": "anillo",
+    "target": "ring"
+  },
+  {
+    "source": "carácter",
+    "target": "character"
+  },
+  {
+    "source": "insecto",
+    "target": "insect"
+  },
+  {
+    "source": "capturado",
+    "target": "caught"
+  },
+  {
+    "source": "período",
+    "target": "period"
+  },
+  {
+    "source": "indicar",
+    "target": "indicate"
+  },
+  {
+    "source": "Radio",
+    "target": "radio"
+  },
+  {
+    "source": "habló",
+    "target": "spoke"
+  },
+  {
+    "source": "átomo",
+    "target": "atom"
+  },
+  {
+    "source": "humana",
+    "target": "human"
+  },
+  {
+    "source": "historia",
+    "target": "history"
+  },
+  {
+    "source": "efecto",
+    "target": "effect"
+  },
+  {
+    "source": "eléctrica",
+    "target": "electric"
+  },
+  {
+    "source": "esperar",
+    "target": "expect"
+  },
+  {
+    "source": "hueso",
+    "target": "bone"
+  },
+  {
+    "source": "ferrocarril",
+    "target": "rail"
+  },
+  {
+    "source": "imaginar",
+    "target": "imagine"
+  },
+  {
+    "source": "proporcionar",
+    "target": "provide"
+  },
+  {
+    "source": "acuerdo",
+    "target": "agree"
+  },
+  {
+    "source": "\"por tanto,\"",
+    "target": "thus"
+  },
+  {
+    "source": "suave",
+    "target": "gentle"
+  },
+  {
+    "source": "mujer",
+    "target": "woman"
+  },
+  {
+    "source": "capitán",
+    "target": "captain"
+  },
+  {
+    "source": "adivinar",
+    "target": "guess"
+  },
+  {
+    "source": "necesario",
+    "target": "necessary"
+  },
+  {
+    "source": "agudo",
+    "target": "sharp"
+  },
+  {
+    "source": "ala",
+    "target": "wing"
+  },
+  {
+    "source": "crear",
+    "target": "create"
+  },
+  {
+    "source": "vecino",
+    "target": "neighbor"
+  },
+  {
+    "source": "lavado",
+    "target": "wash"
+  },
+  {
+    "source": "bate",
+    "target": "bat"
+  },
+  {
+    "source": "más bien",
+    "target": "rather"
+  },
+  {
+    "source": "multitud",
+    "target": "crowd"
+  },
+  {
+    "source": "maíz",
+    "target": "corn"
+  },
+  {
+    "source": "comparar",
+    "target": "compare"
+  },
+  {
+    "source": "poema",
+    "target": "poem"
+  },
+  {
+    "source": "cadena",
+    "target": "string"
+  },
+  {
+    "source": "campana",
+    "target": "bell"
+  },
+  {
+    "source": "dependerá",
+    "target": "depend"
+  },
+  {
+    "source": "carne",
+    "target": "meat"
+  },
+  {
+    "source": "frotar",
+    "target": "rub"
+  },
+  {
+    "source": "tubo",
+    "target": "tube"
+  },
+  {
+    "source": "famoso",
+    "target": "famous"
+  },
+  {
+    "source": "dólar",
+    "target": "dollar"
+  },
+  {
+    "source": "corriente",
+    "target": "stream"
+  },
+  {
+    "source": "miedo",
+    "target": "fear"
+  },
+  {
+    "source": "vista",
+    "target": "sight"
+  },
+  {
+    "source": "delgado",
+    "target": "thin"
+  },
+  {
+    "source": "triángulo",
+    "target": "triangle"
+  },
+  {
+    "source": "planeta",
+    "target": "planet"
+  },
+  {
+    "source": "prisa",
+    "target": "hurry"
+  },
+  {
+    "source": "jefe",
+    "target": "chief"
+  },
+  {
+    "source": "colonia",
+    "target": "colony"
+  },
+  {
+    "source": "reloj",
+    "target": "clock"
+  },
+  {
+    "source": "mina",
+    "target": "mine"
+  },
+  {
+    "source": "empate",
+    "target": "tie"
+  },
+  {
+    "source": "entrar",
+    "target": "enter"
+  },
+  {
+    "source": "importante",
+    "target": "major"
+  },
+  {
+    "source": "fresco",
+    "target": "fresh"
+  },
+  {
+    "source": "búsqueda",
+    "target": "search"
+  },
+  {
+    "source": "enviar",
+    "target": "send"
+  },
+  {
+    "source": "amarillo",
+    "target": "yellow"
+  },
+  {
+    "source": "pistola",
+    "target": "gun"
+  },
+  {
+    "source": "permitir",
+    "target": "allow"
+  },
+  {
+    "source": "print",
+    "target": "print"
+  },
+  {
+    "source": "muerto",
+    "target": "dead"
+  },
+  {
+    "source": "lugar",
+    "target": "spot"
+  },
+  {
+    "source": "desierto",
+    "target": "desert"
+  },
+  {
+    "source": "traje",
+    "target": "suit"
+  },
+  {
+    "source": "actual",
+    "target": "current"
+  },
+  {
+    "source": "ascensor",
+    "target": "lift"
+  },
+  {
+    "source": "rosa",
+    "target": "rose"
+  },
+  {
+    "source": "llegar",
+    "target": "arrive"
+  },
+  {
+    "source": "master",
+    "target": "master"
+  },
+  {
+    "source": "pista",
+    "target": "track"
+  },
+  {
+    "source": "padre",
+    "target": "parent"
+  },
+  {
+    "source": "orilla",
+    "target": "shore"
+  },
+  {
+    "source": "división",
+    "target": "division"
+  },
+  {
+    "source": "hoja",
+    "target": "sheet"
+  },
+  {
+    "source": "sustancia",
+    "target": "substance"
+  },
+  {
+    "source": "favorecer",
+    "target": "favor"
+  },
+  {
+    "source": "conectar",
+    "target": "connect"
+  },
+  {
+    "source": "mensaje",
+    "target": "post"
+  },
+  {
+    "source": "pasar",
+    "target": "spend"
+  },
+  {
+    "source": "acorde",
+    "target": "chord"
+  },
+  {
+    "source": "grasa",
+    "target": "fat"
+  },
+  {
+    "source": "contento",
+    "target": "glad"
+  },
+  {
+    "source": "originales",
+    "target": "original"
+  },
+  {
+    "source": "cuota",
+    "target": "share"
+  },
+  {
+    "source": "estación",
+    "target": "station"
+  },
+  {
+    "source": "papá",
+    "target": "dad"
+  },
+  {
+    "source": "pan",
+    "target": "bread"
+  },
+  {
+    "source": "cobrar",
+    "target": "charge"
+  },
+  {
+    "source": "adecuada",
+    "target": "proper"
+  },
+  {
+    "source": "barra",
+    "target": "bar"
+  },
+  {
+    "source": "oferta",
+    "target": "offer"
+  },
+  {
+    "source": "segmento",
+    "target": "segment"
+  },
+  {
+    "source": "esclavo",
+    "target": "slave"
+  },
+  {
+    "source": "pato",
+    "target": "duck"
+  },
+  {
+    "source": "instantánea",
+    "target": "instant"
+  },
+  {
+    "source": "mercado",
+    "target": "market"
+  },
+  {
+    "source": "grado",
+    "target": "degree"
+  },
+  {
+    "source": "poblar",
+    "target": "populate"
+  },
+  {
+    "source": "polluelo",
+    "target": "chick"
+  },
+  {
+    "source": "querido",
+    "target": "dear"
+  },
+  {
+    "source": "enemigo",
+    "target": "enemy"
+  },
+  {
+    "source": "responder",
+    "target": "reply"
+  },
+  {
+    "source": "bebida",
+    "target": "drink"
+  },
+  {
+    "source": "producirse",
+    "target": "occur"
+  },
+  {
+    "source": "apoyo",
+    "target": "support"
+  },
+  {
+    "source": "discurso",
+    "target": "speech"
+  },
+  {
+    "source": "naturaleza",
+    "target": "nature"
+  },
+  {
+    "source": "alcance",
+    "target": "range"
+  },
+  {
+    "source": "vapor",
+    "target": "steam"
+  },
+  {
+    "source": "movimiento",
+    "target": "motion"
+  },
+  {
+    "source": "camino",
+    "target": "path"
+  },
+  {
+    "source": "líquido",
+    "target": "liquid"
+  },
+  {
+    "source": "log",
+    "target": "log"
+  },
+  {
+    "source": "significado",
+    "target": "meant"
+  },
+  {
+    "source": "cociente",
+    "target": "quotient"
+  },
+  {
+    "source": "dientes",
+    "target": "teeth"
+  },
+  {
+    "source": "concha",
+    "target": "shell"
+  },
+  {
+    "source": "cuello",
+    "target": "neck"
+  },
+  {
+    "source": "oxígeno",
+    "target": "oxygen"
+  },
+  {
+    "source": "azúcar",
+    "target": "sugar"
+  },
+  {
+    "source": "muerte",
+    "target": "death"
+  },
+  {
+    "source": "bastante",
+    "target": "pretty"
+  },
+  {
+    "source": "habilidad",
+    "target": "skill"
+  },
+  {
+    "source": "mujeres",
+    "target": "women"
+  },
+  {
+    "source": "temporada",
+    "target": "season"
+  },
+  {
+    "source": "solución",
+    "target": "solution"
+  },
+  {
+    "source": "imán",
+    "target": "magnet"
+  },
+  {
+    "source": "plata",
+    "target": "silver"
+  },
+  {
+    "source": "gracias",
+    "target": "thank"
+  },
+  {
+    "source": "rama",
+    "target": "branch"
+  },
+  {
+    "source": "partido",
+    "target": "match"
+  },
+  {
+    "source": "sufijo",
+    "target": "suffix"
+  },
+  {
+    "source": "especialmente",
+    "target": "especially"
+  },
+  {
+    "source": "higo",
+    "target": "fig"
+  },
+  {
+    "source": "miedo",
+    "target": "afraid"
+  },
+  {
+    "source": "enorme",
+    "target": "huge"
+  },
+  {
+    "source": "hermana",
+    "target": "sister"
+  },
+  {
+    "source": "acero",
+    "target": "steel"
+  },
+  {
+    "source": "discutir",
+    "target": "discuss"
+  },
+  {
+    "source": "adelante",
+    "target": "forward"
+  },
+  {
+    "source": "similar",
+    "target": "similar"
+  },
+  {
+    "source": "guiar",
+    "target": "guide"
+  },
+  {
+    "source": "experiencia",
+    "target": "experience"
+  },
+  {
+    "source": "puntuación",
+    "target": "score"
+  },
+  {
+    "source": "manzana",
+    "target": "apple"
+  },
+  {
+    "source": "comprado",
+    "target": "bought"
+  },
+  {
+    "source": "llevado",
+    "target": "led"
+  },
+  {
+    "source": "pitch",
+    "target": "pitch"
+  },
+  {
+    "source": "abrigo",
+    "target": "coat"
+  },
+  {
+    "source": "masa",
+    "target": "mass"
+  },
+  {
+    "source": "tarjeta",
+    "target": "card"
+  },
+  {
+    "source": "banda",
+    "target": "band"
+  },
+  {
+    "source": "cuerda",
+    "target": "rope"
+  },
+  {
+    "source": "deslizamiento",
+    "target": "slip"
+  },
+  {
+    "source": "ganar",
+    "target": "win"
+  },
+  {
+    "source": "soñar",
+    "target": "dream"
+  },
+  {
+    "source": "noche",
+    "target": "evening"
+  },
+  {
+    "source": "condición",
+    "target": "condition"
+  },
+  {
+    "source": "pienso",
+    "target": "feed"
+  },
+  {
+    "source": "herramienta",
+    "target": "tool"
+  },
+  {
+    "source": "totales",
+    "target": "total"
+  },
+  {
+    "source": "básico",
+    "target": "basic"
+  },
+  {
+    "source": "olor",
+    "target": "smell"
+  },
+  {
+    "source": "valle",
+    "target": "valley"
+  },
+  {
+    "source": "ni",
+    "target": "nor"
+  },
+  {
+    "source": "doble",
+    "target": "double"
+  },
+  {
+    "source": "asiento",
+    "target": "seat"
+  },
+  {
+    "source": "continuar",
+    "target": "continue"
+  },
+  {
+    "source": "bloque",
+    "target": "block"
+  },
+  {
+    "source": "tabla",
+    "target": "chart"
+  },
+  {
+    "source": "sombrero",
+    "target": "hat"
+  },
+  {
+    "source": "vender",
+    "target": "sell"
+  },
+  {
+    "source": "éxito",
+    "target": "success"
+  },
+  {
+    "source": "empresa",
+    "target": "company"
+  },
+  {
+    "source": "restar",
+    "target": "subtract"
+  },
+  {
+    "source": "evento",
+    "target": "event"
+  },
+  {
+    "source": "\"particular,\"",
+    "target": "particular"
+  },
+  {
+    "source": "acuerdo",
+    "target": "deal"
+  },
+  {
+    "source": "nadar",
+    "target": "swim"
+  },
+  {
+    "source": "plazo",
+    "target": "term"
+  },
+  {
+    "source": "opuesta",
+    "target": "opposite"
+  },
+  {
+    "source": "esposa",
+    "target": "wife"
+  },
+  {
+    "source": "zapato",
+    "target": "shoe"
+  },
+  {
+    "source": "hombro",
+    "target": "shoulder"
+  },
+  {
+    "source": "propagación",
+    "target": "spread"
+  },
+  {
+    "source": "organizar",
+    "target": "arrange"
+  },
+  {
+    "source": "campamento",
+    "target": "camp"
+  },
+  {
+    "source": "inventar",
+    "target": "invent"
+  },
+  {
+    "source": "algodón",
+    "target": "cotton"
+  },
+  {
+    "source": "nacido",
+    "target": "born"
+  },
+  {
+    "source": "determinar",
+    "target": "determine"
+  },
+  {
+    "source": "cuarto de galón",
+    "target": "quart"
+  },
+  {
+    "source": "nueve",
+    "target": "nine"
+  },
+  {
+    "source": "camión",
+    "target": "truck"
+  },
+  {
+    "source": "ruido",
+    "target": "noise"
+  },
+  {
+    "source": "nivel",
+    "target": "level"
+  },
+  {
+    "source": "oportunidad",
+    "target": "chance"
+  },
+  {
+    "source": "reunir",
+    "target": "gather"
+  },
+  {
+    "source": "tienda",
+    "target": "shop"
+  },
+  {
+    "source": "tramo",
+    "target": "stretch"
+  },
+  {
+    "source": "lanzar",
+    "target": "throw"
+  },
+  {
+    "source": "brillo",
+    "target": "shine"
+  },
+  {
+    "source": "propiedad",
+    "target": "property"
+  },
+  {
+    "source": "columna",
+    "target": "column"
+  },
+  {
+    "source": "molécula",
+    "target": "molecule"
+  },
+  {
+    "source": "seleccionar",
+    "target": "select"
+  },
+  {
+    "source": "mal",
+    "target": "wrong"
+  },
+  {
+    "source": "gris",
+    "target": "gray"
+  },
+  {
+    "source": "repita",
+    "target": "repeat"
+  },
+  {
+    "source": "exigir",
+    "target": "require"
+  },
+  {
+    "source": "amplio",
+    "target": "broad"
+  },
+  {
+    "source": "preparar",
+    "target": "prepare"
+  },
+  {
+    "source": "sal",
+    "target": "salt"
+  },
+  {
+    "source": "nariz",
+    "target": "nose"
+  },
+  {
+    "source": "plurales",
+    "target": "plural"
+  },
+  {
+    "source": "cólera",
+    "target": "anger"
+  },
+  {
+    "source": "reclamación",
+    "target": "claim"
+  },
+  {
+    "source": "continente",
+    "target": "continent"
+  }
+]
