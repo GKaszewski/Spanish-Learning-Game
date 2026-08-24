@@ -2,7 +2,8 @@ using UnityEngine;
 using System.Collections;
 using System;
 
-public class AFKDamage : MonoBehaviour {
+public class AFKDamage : MonoBehaviour
+{
     private Action triggerHint;
     private float sinceLastMovementTime = 0f;
     private float currentAfkAllowedTime = 10f;
@@ -11,26 +12,33 @@ public class AFKDamage : MonoBehaviour {
     public float minAfkAllowedTime = 2.5f;
     public float afkAllowedTime = 10f;
 
-    public PlayerHealth playerHealth;
+    [SerializeField] private SessionState sessionState;
+    [SerializeField] private PlayerHealthController playerHealth;
     public float damage = 5f;
 
     public GameObject hintUI;
 
-    private void OnEnable() {
+    private void OnEnable()
+    {
         triggerHint += ShowHint;
     }
 
-    private void OnDisable() {
+    private void OnDisable()
+    {
         triggerHint -= ShowHint;
     }
 
-    private void Update() {
-        if (GameManager.isMoving) {
+    private void Update()
+    {
+        if (sessionState.IsPlayerMoving)
+        {
             currentAfkAllowedTime = afkAllowedTime;
             sinceLastMovementTime = 0f;
-        } else sinceLastMovementTime += Time.deltaTime;
-        
-        if (sinceLastMovementTime > currentAfkAllowedTime) {
+        }
+        else sinceLastMovementTime += Time.deltaTime;
+
+        if (sinceLastMovementTime > currentAfkAllowedTime)
+        {
             if (!isHintShown) triggerHint?.Invoke();
             playerHealth.TakeDamage(damage);
             sinceLastMovementTime = 0f;
@@ -39,7 +47,8 @@ public class AFKDamage : MonoBehaviour {
         }
     }
 
-    private void ShowHint() {
+    private void ShowHint()
+    {
         isHintShown = true;
         LeanTween.cancel(hintUI);
         LeanTween.moveLocal(hintUI, new Vector3(0f, -313f, 0f), 1.25f)
@@ -49,7 +58,8 @@ public class AFKDamage : MonoBehaviour {
         StartCoroutine(HideHintUI());
     }
 
-    private IEnumerator HideHintUI() {
+    private IEnumerator HideHintUI()
+    {
         yield return new WaitForSeconds(2f);
         LeanTween.cancel(hintUI);
         LeanTween.moveLocal(hintUI, new Vector3(0f, -813f, 0f), 0.75f)

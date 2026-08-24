@@ -10,7 +10,7 @@ using UnityEngine;
 /// <summary>
 /// Q3-based first person controller
 /// </summary>
-public class FpsController : MonoBehaviour
+public class FpsController : MonoBehaviour, IPlayerController
 {
     #region Drag Drop
     [SerializeField]
@@ -33,6 +33,8 @@ public class FpsController : MonoBehaviour
 
     [SerializeField]
     private List<Transform> _groundedRayPositions;
+
+    [SerializeField] private SessionState sessionState;
     #endregion
 
     #region Movement Parameters
@@ -86,7 +88,11 @@ public class FpsController : MonoBehaviour
 
     // Vertical look
     private float _pitch = 0; // We keep track of this value since we want to clamp it
-    private const float Sensitivity = 150;
+    [SerializeField] private float sensitivity = 2f;
+
+    public bool IsMoving { get; private set; }
+
+    public void SetEnabled(bool enabled) => this.enabled = enabled;
 
     // Caching...
     private readonly Collider[] _overlappingColliders = new Collider[10]; // Hope no more is needed
@@ -147,10 +153,10 @@ public class FpsController : MonoBehaviour
         //_hook.ExternalUpdate(dt, _transform.position);
 
         // Mouse look
-        _pitch += Input.GetAxis("Mouse Y") * -Sensitivity * dt;
+        _pitch += Input.GetAxis("Mouse Y") * -sensitivity;
         _pitch = Mathf.Clamp(_pitch, -89, 89);
         _camTransform.localRotation = Quaternion.Euler(Vector3.right * _pitch);
-        _transform.rotation *= Quaternion.Euler(Input.GetAxis("Mouse X") * Sensitivity * dt * Vector3.up);
+        _transform.rotation *= Quaternion.Euler(Input.GetAxis("Mouse X") * sensitivity * Vector3.up);
         
         // MOVEMENT
         var wishDir = _camTransform.TransformDirectionHorizontal(_moveInput); // We want to go in this direction
@@ -196,7 +202,8 @@ public class FpsController : MonoBehaviour
         }
 
         var displacement = _velocity * dt;
-        GameManager.isMoving = displacement.magnitude > 0.01;
+        IsMoving = displacement.magnitude > 0.01f;
+        if (sessionState != null) sessionState.IsPlayerMoving = IsMoving;
         
         // If we're moving too fast, make sure we don't hollow through any collider
         if (displacement.magnitude > _collisionVolume.radius)
